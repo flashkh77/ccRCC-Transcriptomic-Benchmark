@@ -1,0 +1,25 @@
+{
+  "automatic_next_stage": false,
+  "decision": "FAIL_EXTERNAL_VALIDATION",
+  "external_patient_set": [
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9"
+  ],
+  "mean_delta_B0": 0.003969162323705181,
+  "median_delta_B0": 0.002660284704406865,
+  "one_sided_sign_test_p": 0.36328125,
+  "patients_improved_vs_B0": 5,
+  "prediction_hash_unchanged_after_scoring": true,
+  "prediction_hash_verified_before_scoring": true,
+  "prediction_sha256": "3C62D5CA20D904755E09086AA72F635968C93A04468A5EAC9F02D322B579A639",
+  "required_improved_patients": 7,
+  "required_technical_patients": 8,
+  "scientific_gate_pass": false,
+  "technical_patients_evaluable": 8
+}

@@ -1,0 +1,2 @@
+﻿contrast,n_patients,mean_paired_difference,median_paired_difference,bootstrap95_low,bootstrap95_high,exact_signflip_p,patients_scvi_better,practical_effect_threshold,practical_effect_status,strict_replacement_status
+SCVI128_MINUS_SVD128,14,-0.006441838449387164,-0.004404672427100242,-0.00917495296141494,-0.004199092331545751,0.0001220703125,0,0.0025,FAIL,FAIL

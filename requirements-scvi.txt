@@ -1,0 +1,3 @@
+-r requirements-core.txt
+torch==2.15.0+cpu
+scvi-tools==1.5.3

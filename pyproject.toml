@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccrcc-transcriptomic-benchmark"
+version = "5.2.0"
+description = "Leakage-controlled cross-patient transcriptomic representation benchmark for ccRCC"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "All rights reserved; private review only"}
+dependencies = [
+  "numpy==2.5.5",
+  "scipy==1.18.1",
+  "pandas==3.1.2",
+  "scikit-learn",
+  "matplotlib",
+  "h5py",
+  "anndata==0.13.5",
+  "psutil",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
